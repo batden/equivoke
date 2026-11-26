@@ -154,6 +154,7 @@ deps=(
   libxinerama-dev
   libxkbcommon-x11-dev
   libxkbfile-dev
+  libxpresent-dev
   libxrandr-dev
   libxss-dev
   libxtst-dev
