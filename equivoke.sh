@@ -246,7 +246,7 @@ rebuild_optim() {
           -Dbindings=lua,cxx \
           -Devas-loaders-disabler= \
           -Dglib=true \
-          -Dopengl=full \
+          -Dopengl=es-egl \
           -Ddrm=false \
           -Dwl=false \
           -Dbuild-tests=false \
