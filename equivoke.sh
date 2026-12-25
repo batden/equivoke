@@ -224,6 +224,9 @@ build_plain() {
 }
 
 # --- Update build (Xorg) ---
+# If the efl rebuild fails repeatedly, run EVAKUATE.SH
+# then reinstall the environment.
+
 rebuild_optim() {
   bin_deps
   e_tokens
@@ -288,6 +291,9 @@ rebuild_optim() {
 }
 
 # --- Update build (Wayland) ---
+# If the efl rebuild fails repeatedly, run EVAKUATE.SH
+# then reinstall the environment.
+
 rebuild_wayld() {
   if [ "$XDG_SESSION_TYPE" == "tty" ] && [ "$XDG_CURRENT_DESKTOP" == "Enlightenment" ]; then
     err_msg "Please log in to the default desktop environment to execute this script."
