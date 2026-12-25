@@ -190,7 +190,7 @@ build_plain() {
           -Dglib=true \
           -Ddocs=false \
           -Dpipewire=false
-        ninja -C build
+        ninja -C build || mng_err
         ;;
       enlightenment)
         meson setup build -Dbuildtype=plain
